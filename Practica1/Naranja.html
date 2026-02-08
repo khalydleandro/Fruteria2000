@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fruteria 2000</title>
+
+        <style>
+
+            @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+            
+            #Menu{
+                width: 100%;
+                background-color: rgb(0, 184, 77);
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            }
+            table th a img{
+                width: 120px;
+            
+            }
+
+            body{
+                background-color: rgb(0, 184, 77);
+            }
+
+            p{
+                font-weight: bold;
+                text-align: center;
+                color: #00ff6a;
+                font-size: 100px;
+                font-family: "Fredoka", sans-serif;
+            }
+
+            a{
+                text-decoration: none;
+            }
+
+
+            #Logo{
+                color: #008839d7;
+                font-size: 30px;
+                padding-top: 10px;
+            }
+
+           #title{
+            font-size: 70px;
+            font-family: "Fredoka", sans-serif;
+            color:#EB4046 ;
+            animation: fadeIn 1s ease forwards;
+            
+           }
+
+           @keyframes fadeIn {
+                from {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+           #text{
+            font-size: 40px ;
+            font-family: "Fredoka", sans-serif;
+            animation: fadeIn 1.5s ease forwards;
+
+             
+           }
+
+           #imagen{
+
+            padding-left: 50px;
+            display: flex;
+            
+           }
+        
+           @keyframes cascabeleo {
+                0%   { transform: rotate(0deg); }
+                20%  { transform: rotate(5deg); }
+                40%  { transform: rotate(-5deg); }
+                60%  { transform: rotate(4deg); }
+                80%  { transform: rotate(-4deg); }
+                100% { transform: rotate(0deg); }
+            }
+
+            .imagenes {
+            transition: transform 0.2s;
+            }
+
+            .imagenes:hover {
+                animation: cascabeleo 0.4s ease-in-out;
+            }
+        </style>
+
+    </head>
+    <body>
+        <div id="Menu" align="center">
+            <table id="tabla">
+                <th>
+                <a href="index.html"><p id="Logo">FRUTERIA 2000</p></a>
+                </th>
+
+                <th>
+                    <a href="Naranja.html"><img class="imagenes" src="Fruta-01.png"></a>
+                </th>
+
+                <th>
+                    <a href="Dragon.html"><img class="imagenes" src="Fruta-02.png"></a>
+                </th>
+
+                <th>
+                    <a href="Manzana.html"><img class="imagenes" src="Fruta-03.png"></a>
+                </th>
+
+                <th>
+                    <a href="Pera.html"><img class="imagenes" src="Fruta-04.png"></a>
+                </th>
+
+            </table>
+
+        </div>
+
+        <p id="title">¡Toron-ja!</p>
+        <p id="text">La toronja (o pomelo) es un híbrido natural, no una fruta original, surgido en el Caribe en el siglo XVII por el cruce entre el pomelo y la naranja dulce. </p>
+        
+        <div align="center">
+            
+        <img src="Fruta-01.png" id="imagen">
+        
+        </div>
+        
+        
+        
+    </body>
+</html>
